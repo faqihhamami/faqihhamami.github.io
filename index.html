@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faqih Hamami · Dosen Sistem Informasi, Telkom University</title>
+<meta name="description" content="Faqih Hamami, S.Kom., M.T. Dosen Sistem Informasi Telkom University: data engineering, data analytics, basis data, dan machine learning. Materi kuliah dan profil.">
+<meta property="og:title" content="Faqih Hamami · Let data lead the way">
+<meta property="og:description" content="Dosen Sistem Informasi, Telkom University. Data engineering, analytics, basis data.">
+<meta property="og:image" content="assets/foto.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1016; --bg2:#0f161e; --card:#121b25; --line:#1f2b38; --line2:#2a3949;
+  --ink:#e6edf3; --soft:#9fb0c0; --mute:#6b7e90;
+  --acc:#f0901a; --acc2:#ffb454; --cyan:#4fc3d9; --green:#5fd38d;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);
+  background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:22px 22px}
+a{color:var(--acc2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--acc);color:#111;padding:6px 10px;z-index:9}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:5;background:rgba(11,16,22,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:58px}
+.logo{font:600 17px var(--mono);color:var(--ink)}
+.logo b{color:var(--acc)}
+.logo:hover{text-decoration:none}
+.top nav{display:flex;gap:4px;margin-left:12px;flex-wrap:wrap}
+.top nav a{color:var(--soft);font-size:14px;padding:6px 10px;border-radius:7px}
+.top nav a:hover{background:var(--card);color:var(--ink);text-decoration:none}
+.tog{margin-left:auto;display:flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.tog button{background:none;border:0;color:var(--soft);font:600 12px var(--mono);padding:7px 11px;cursor:pointer}
+.tog button[aria-pressed="true"]{background:var(--acc);color:#14100a}
+
+/* hero */
+.hero{padding:72px 0 40px;display:grid;grid-template-columns:1fr 260px;gap:48px;align-items:center}
+.prompt{font:13px var(--mono);color:var(--mute);margin-bottom:14px}
+.prompt b{color:var(--acc);font-weight:500}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 6px;letter-spacing:-.02em}
+.deg{color:var(--soft);font-weight:500;font-size:.5em;letter-spacing:0}
+.role{font-size:19px;color:var(--soft);margin:8px 0 18px}
+.role b{color:var(--ink);font-weight:600}
+.tag{font-size:clamp(22px,3vw,30px);font-weight:800;margin:0 0 22px;letter-spacing:-.01em}
+.tag em{font-style:normal;color:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2);background:var(--card);color:var(--ink);
+  font:500 13px var(--mono);padding:7px 12px;border-radius:8px}
+.links a:hover{border-color:var(--acc);text-decoration:none}
+.links a.pri{background:var(--acc);border-color:var(--acc);color:#14100a;font-weight:600}
+.links svg{width:15px;height:15px;fill:currentColor}
+.photo{position:relative;justify-self:center}
+.photo img{width:240px;height:240px;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--bg);
+  box-shadow:0 0 0 2px var(--acc),0 20px 60px rgba(240,144,26,.18)}
+.photo .badge{position:absolute;right:-6px;bottom:18px;background:var(--card);border:1px solid var(--line2);border-radius:999px;
+  font:500 12px var(--mono);color:var(--green);padding:5px 11px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 0}
+.stat{border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font:700 26px var(--mono);color:var(--acc2)}
+.stat span{font-size:13px;color:var(--soft)}
+
+/* sections */
+section.s{padding:56px 0 8px;scroll-margin-top:60px}
+h2{font:600 14px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--acc);margin:0 0 6px}
+h2 span{color:var(--mute);font-weight:400;text-transform:none;letter-spacing:0;margin-left:8px}
+.lead{font-size:22px;font-weight:700;margin:0 0 20px;letter-spacing:-.01em}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.about p{color:var(--soft);margin:0 0 14px}
+.about p b{color:var(--ink)}
+.box{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:20px 22px}
+.box h3{font:600 13px var(--mono);color:var(--mute);margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 12.5px var(--mono);border:1px solid var(--line2);color:var(--soft);padding:4px 9px;border-radius:6px}
+
+/* materi */
+.feat{display:grid;grid-template-columns:1.25fr 1fr;border:1px solid var(--line2);border-radius:16px;overflow:hidden;background:var(--card)}
+.feat:hover{border-color:var(--acc);text-decoration:none}
+.feat .txt{padding:28px 30px}
+.feat .k{font:500 12px var(--mono);color:var(--cyan)}
+.feat h3{font-size:26px;margin:6px 0 8px;color:var(--ink)}
+.feat p{color:var(--soft);margin:0 0 16px}
+.feat .go{font:600 14px var(--mono);color:var(--acc)}
+.term{background:#070b10;border-left:1px solid var(--line);padding:22px 22px;font:12.5px/1.75 var(--mono);color:#b9c6d2;white-space:pre;overflow:hidden}
+.term .p{color:var(--acc)}.term .kw{color:#7aa2f7}.term .n{color:var(--mute)}.term .ok{color:var(--green)}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.soon{border:1px dashed var(--line2);border-radius:12px;padding:16px 18px;color:var(--mute)}
+.soon b{display:block;color:var(--soft);font-weight:600;margin-bottom:2px}
+.soon span{font:12px var(--mono)}
+
+/* courses */
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;padding:0;margin:0;list-style:none}
+.courses li{border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:10px 14px;font-size:14.5px}
+.courses li i{font-style:normal;font:500 11px var(--mono);color:var(--acc);margin-right:8px}
+.courses li.hl{border-color:rgba(240,144,26,.5)}
+
+/* timeline */
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 26px 34px}
+.tl li:before{content:"";position:absolute;left:1px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--line2)}
+.tl li.now:before{border-color:var(--acc);background:var(--acc)}
+.tl .h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.tl .h b{font-size:17px}
+.tl .org{color:var(--acc2);font-weight:500}
+.tl .when{font:12.5px var(--mono);color:var(--mute);margin:2px 0 6px}
+.tl .when .live{color:var(--green);margin-left:6px}
+.tl p{margin:0;color:var(--soft);font-size:15px;max-width:760px}
+.grp{font:600 12px var(--mono);color:var(--mute);margin:4px 0 14px 34px;text-transform:uppercase;letter-spacing:.06em}
+
+/* edu + cert */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.edu b{font-size:17px;display:block}
+.edu .d{color:var(--acc2)}
+.edu .when{font:12.5px var(--mono);color:var(--mute)}
+.edu p{margin:8px 0 0;color:var(--soft);font-size:14.5px}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.cert{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}
+.cert .ic{width:38px;height:38px;border-radius:9px;display:grid;place-items:center;font:700 13px var(--mono);color:#0b1016}
+.cert b{display:block;font-size:14.5px;line-height:1.35}
+.cert span{font:12px var(--mono);color:var(--mute)}
+.cert span.exp{color:#8a6a6a}
+
+/* research */
+.ids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.ids a{border:1px solid var(--line2);background:var(--card);border-radius:12px;padding:14px 16px;color:var(--ink)}
+.ids a:hover{border-color:var(--acc);text-decoration:none}
+.ids b{display:block}
+.ids span{font:12px var(--mono);color:var(--mute)}
+
+footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:40px;gap:28px}
+  .photo{order:-1;justify-self:start}.photo img{width:150px;height:150px}.photo .badge{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .about,.feat,.two{grid-template-columns:1fr}
+  .term{border-left:0;border-top:1px solid var(--line)}
+  .more,.ids{grid-template-columns:1fr}
+  .top nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tentang" data-i18n data-id="Langsung ke isi" data-en="Skip to content">Langsung ke isi</a>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#">faqih<b>_</b>hamami</a>
+  <nav aria-label="Navigasi">
+    <a href="#tentang" data-i18n data-id="tentang" data-en="about">tentang</a>
+    <a href="#materi" data-i18n data-id="materi kuliah" data-en="teaching">materi kuliah</a>
+    <a href="#pengalaman" data-i18n data-id="pengalaman" data-en="experience">pengalaman</a>
+    <a href="#sertifikasi" data-i18n data-id="sertifikasi" data-en="certifications">sertifikasi</a>
+    <a href="#riset" data-i18n data-id="riset" data-en="research">riset</a>
+  </nav>
+  <div class="tog" id="ltog" role="group" aria-label="Bahasa / Language"></div>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+  <div>
+    <div class="prompt"><b>&gt;&gt;</b> SELECT * FROM dosen WHERE kode = 'FQH';</div>
+    <h1>Faqih Hamami <span class="deg">S.Kom., M.T.</span></h1>
+    <p class="role" data-i18n data-id="&lt;b&gt;Dosen Sistem Informasi&lt;/b&gt; · Telkom University, Bandung" data-en="&lt;b&gt;Lecturer in Information Systems&lt;/b&gt; · Telkom University, Bandung"><b>Dosen Sistem Informasi</b> · Telkom University, Bandung</p>
+    <p class="tag">Let <em>data</em> lead the way.</p>
+    <div class="links">
+      <a class="pri" href="database-plans/index.html"><svg viewBox="0 0 24 24"><path d="M12 2C7 2 3 3.8 3 6v12c0 2.2 4 4 9 4s9-1.8 9-4V6c0-2.2-4-4-9-4zm0 2c4.4 0 7 1.4 7 2s-2.6 2-7 2-7-1.4-7-2 2.6-2 7-2zm7 14c0 .6-2.6 2-7 2s-7-1.4-7-2v-2.3c1.6.9 4.2 1.3 7 1.3s5.4-.4 7-1.3V18zm0-5c0 .6-2.6 2-7 2s-7-1.4-7-2v-2.3C6.6 11.6 9.2 12 12 12s5.4-.4 7-1.3V13z"/></svg>Database Plans</a>
+      <a href="dwbi-plans/index.html"><svg viewBox="0 0 24 24"><path d="M3 3h2v16h16v2H3zM7 13h3v5H7zm5-4h3v9h-3zm5-5h3v14h-3z"/></svg>DWBI Plans</a>
+      <a href="dm-plans/index.html"><svg viewBox="0 0 24 24"><path d="M5 5a2 2 0 1 1 0 .01zM19 4a2 2 0 1 1 0 .01zM12 11a2 2 0 1 1 0 .01zM6 18a2 2 0 1 1 0 .01zM18 18a2 2 0 1 1 0 .01zM5 5l7 6 7-7M12 11l-6 7m6-7 6 7" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>DM Plans</a>
+      <a href="https://www.linkedin.com/in/faqihhamami/" rel="me noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
+      <a href="https://github.com/faqihhamami" rel="me noopener"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      <a href="https://www.youtube.com/@faqihhamami/" rel="me noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-4.8.5-4.8s0-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>YouTube</a>
+      <a href="https://ngodingdata.com" rel="me noopener"><svg viewBox="0 0 24 24"><path d="M8.6 16.6 4 12l4.6-4.6L7.2 6 1.2 12l6 6zm6.8 0L20 12l-4.6-4.6L16.8 6l6 6-6 6z"/></svg>ngodingdata.com</a>
+    </div>
+  </div>
+  <div class="photo">
+    <img src="assets/foto.jpg" alt="Foto Faqih Hamami" width="240" height="240">
+    <span class="badge">● Telkom University</span>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><b>2020</b><span data-i18n data-id="mengajar di Telkom University" data-en="teaching at Telkom University">mengajar di Telkom University</span></div>
+  <div class="stat"><b>11</b><span data-i18n data-id="mata kuliah yang pernah diampu" data-en="courses taught">mata kuliah yang pernah diampu</span></div>
+  <div class="stat"><b>9</b><span data-i18n data-id="sertifikasi profesional" data-en="professional certifications">sertifikasi profesional</span></div>
+  <div class="stat"><b>7×</b><span data-i18n data-id="angkatan instruktur Digital Talent Scholarship" data-en="Digital Talent Scholarship instructor cohorts">angkatan instruktur Digital Talent Scholarship</span></div>
+</div>
+
+<section class="s" id="tentang">
+  <h2 data-i18n data-id="01 · tentang &lt;span&gt;siapa saya&lt;/span&gt;" data-en="01 · about &lt;span&gt;who I am&lt;/span&gt;">01 · tentang <span>siapa saya</span></h2>
+  <p class="lead" data-i18n data-id="Dosen, praktisi data, dan pengajar yang senang menulis kode." data-en="Lecturer, data practitioner, and teacher who enjoys writing code.">Dosen, praktisi data, dan pengajar yang senang menulis kode.</p>
+  <div class="about">
+    <div>
+      <p data-i18n data-id="Saya Faqih. Saya menempuh S1 Teknik Informatika di &lt;b&gt;ITS Surabaya&lt;/b&gt; dan S2 Informatika di &lt;b&gt;ITB Bandung&lt;/b&gt;, keduanya dengan beasiswa penuh. Saya punya minat besar pada pemrograman dan analisis data." data-en="My name is Faqih. I hold a Bachelor's degree in Informatics Engineering from &lt;b&gt;ITS Surabaya&lt;/b&gt; and a Master's degree in Informatics from &lt;b&gt;ITB Bandung&lt;/b&gt;, both on full scholarships. I have a genuine passion for coding and a keen interest in data analytics.">Saya Faqih. Saya menempuh S1 Teknik Informatika di <b>ITS Surabaya</b> dan S2 Informatika di <b>ITB Bandung</b>, keduanya dengan beasiswa penuh. Saya punya minat besar pada pemrograman dan analisis data.</p>
+      <p data-i18n data-id="Sejak 2020 saya mengajar di Program Studi S1 Sistem Informasi, Fakultas Rekayasa Industri, &lt;b&gt;Telkom University&lt;/b&gt;, dan sejak Oktober 2024 menjabat Sekretaris Program Studi. Sebelumnya saya memimpin Laboratorium Enterprise Data Management (2021–2025)." data-en="Since 2020 I have taught in the S1 Information Systems programme, Faculty of Industrial Engineering, &lt;b&gt;Telkom University&lt;/b&gt;, and since October 2024 I have served as Secretary of the study programme. Before that I led the Enterprise Data Management Laboratory (2021–2025).">Sejak 2020 saya mengajar di Program Studi S1 Sistem Informasi, Fakultas Rekayasa Industri, <b>Telkom University</b>, dan sejak Oktober 2024 menjabat Sekretaris Program Studi. Sebelumnya saya memimpin Laboratorium Enterprise Data Management (2021–2025).</p>
+      <p data-i18n data-id="Saya terus mengikuti perkembangan teknologi data, karena memanfaatkan data dengan baik adalah kunci untuk mendapatkan wawasan yang bermakna dan keputusan yang tepat." data-en="I keep up with the latest advancements in data-related technologies, because leveraging data effectively is crucial for meaningful insights and informed decision-making.">Saya terus mengikuti perkembangan teknologi data, karena memanfaatkan data dengan baik adalah kunci untuk mendapatkan wawasan yang bermakna dan keputusan yang tepat.</p>
+    </div>
+    <div>
+      <div class="box" style="margin-bottom:12px">
+        <h3 data-i18n data-id="bidang minat" data-en="interests">bidang minat</h3>
+        <div class="chips"><span class="chip">Data Engineering</span><span class="chip">Data Analytics</span><span class="chip">Business Intelligence</span><span class="chip">Machine Learning</span><span class="chip">NLP</span><span class="chip">Big Data</span><span class="chip">Database Systems</span><span class="chip">Cloud</span></div>
+      </div>
+      <div class="box">
+        <h3 data-i18n data-id="teknologi" data-en="tools">teknologi</h3>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Hadoop</span><span class="chip">Apache Spark</span><span class="chip">Kafka</span><span class="chip">Airflow</span><span class="chip">Docker</span><span class="chip">D3</span><span class="chip">Node.js</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="materi">
+  <h2 data-i18n data-id="02 · materi kuliah &lt;span&gt;untuk mahasiswa&lt;/span&gt;" data-en="02 · teaching materials &lt;span&gt;for students&lt;/span&gt;">02 · materi kuliah <span>untuk mahasiswa</span></h2>
+  <p class="lead" data-i18n data-id="Materi interaktif yang bisa dipelajari kapan saja." data-en="Interactive materials you can study any time.">Materi interaktif yang bisa dipelajari kapan saja.</p>
+  <a class="feat" href="database-plans/index.html">
+    <div class="txt">
+      <div class="k">BBK1LAB3 · Sistem Basis Data · ID / EN</div>
+      <h3>Database Plans</h3>
+      <p data-i18n data-id="48 kartu pola dari Minggu 1 sampai 13: ERD, normalisasi, DDL, DML, JOIN dan subquery, procedure dan trigger, hak akses, sampai MongoDB. Setiap kartu punya trace langkah demi langkah, kode MySQL dan Oracle, jebakan, dan kuis." data-en="48 pattern cards from Week 1 to 13: ERD, normalisation, DDL, DML, JOINs and subqueries, procedures and triggers, privileges, and MongoDB. Each card has a step-by-step trace, MySQL and Oracle code, pitfalls, and a quiz.">48 kartu pola dari Minggu 1 sampai 13: ERD, normalisasi, DDL, DML, JOIN dan subquery, procedure dan trigger, hak akses, sampai MongoDB. Setiap kartu punya trace langkah demi langkah, kode MySQL dan Oracle, jebakan, dan kuis.</p>
+      <span class="go" data-i18n data-id="buka materi →" data-en="open materials →">buka materi →</span>
+    </div>
+<div class="term" aria-hidden="true"><span class="p">mysql&gt;</span> <span class="kw">SELECT</span> a.nama
+    <span class="n">-&gt;</span> <span class="kw">FROM</span> anggota a
+    <span class="n">-&gt;</span> <span class="kw">LEFT JOIN</span> meminjam m
+    <span class="n">-&gt;</span>   <span class="kw">ON</span> a.nim = m.nim
+    <span class="n">-&gt;</span> <span class="kw">WHERE</span> m.kode_pinjam <span class="kw">IS NULL</span>;
++------+
+| nama |
++------+
+| Maya |
++------+
+<span class="ok">1 row in set (0.00 sec)</span></div>
+  </a>
+  <a class="feat" href="dwbi-plans/index.html" style="margin-top:12px">
+    <div class="txt">
+      <div class="k">Data Warehouse &amp; Business Intelligence · ID / EN</div>
+      <h3>DWBI Plans</h3>
+      <p data-i18n data-id="24 kartu pola dengan data multi-source minimarket (POS, toko online, CRM, pemasok): pemodelan dimensional, profiling dan pembersihan, ETL dengan SCD dan Pentaho PDI, OLAP, sampai measure dan dasbor Power BI." data-en="24 pattern cards with multi-source minimarket data (POS, online store, CRM, supplier): dimensional modelling, profiling and cleaning, ETL with SCD and Pentaho PDI, OLAP, and Power BI measures and dashboards.">24 kartu pola dengan data multi-source minimarket (POS, toko online, CRM, pemasok): pemodelan dimensional, profiling dan pembersihan, ETL dengan SCD dan Pentaho PDI, OLAP, sampai measure dan dasbor Power BI.</p>
+      <span class="go" data-i18n data-id="buka materi →" data-en="open materials →">buka materi →</span>
+    </div>
+<div class="term" aria-hidden="true"><span class="p">dwh=#</span> <span class="kw">SELECT</span> p.kategori,
+<span class="n">dwh-#</span>   <span class="kw">SUM</span>(f.nilai_jual) <span class="kw">AS</span> nilai
+<span class="n">dwh-#</span> <span class="kw">FROM</span> fakta_penjualan f
+<span class="n">dwh-#</span> <span class="kw">JOIN</span> dim_produk p <span class="kw">USING</span> (sk_produk)
+<span class="n">dwh-#</span> <span class="kw">GROUP BY ROLLUP</span> (p.kategori);
+ kategori      |  nilai
+---------------+--------
+ Makanan       |  51500
+ Minuman       | 120600
+ …             |    …
+               | 313600
+<span class="ok">(6 rows)</span></div>
+  </a>
+  <a class="feat" href="dm-plans/index.html" style="margin-top:12px">
+    <div class="txt">
+      <div class="k" data-i18n data-id="Penambangan Data · CRISP-DM · Python · ID / EN" data-en="Data Mining · CRISP-DM · Python · ID / EN">Penambangan Data · CRISP-DM · Python · ID / EN</div>
+      <h3>DM Plans</h3>
+      <p data-i18n data-id="26 kartu yang disusun per tahap CRISP-DM: business understanding dan menerjemahkan masalah bisnis menjadi masalah analitik, persiapan data, klasifikasi, regresi, clustering, asosiasi, time series, evaluasi bisnis, sampai deployment dengan Streamlit. Kode Python (pandas, scikit-learn) di setiap trace benar-benar dijalankan." data-en="26 cards organised by CRISP-DM phase: business understanding and turning business problems into analytical ones, data preparation, classification, regression, clustering, association, time series, business evaluation, and deployment with Streamlit. The Python code (pandas, scikit-learn) in every trace is actually run.">26 kartu yang disusun per tahap CRISP-DM: business understanding dan menerjemahkan masalah bisnis menjadi masalah analitik, persiapan data, klasifikasi, regresi, clustering, asosiasi, time series, evaluasi bisnis, sampai deployment dengan Streamlit. Kode Python (pandas, scikit-learn) di setiap trace benar-benar dijalankan.</p>
+      <span class="go" data-i18n data-id="buka materi →" data-en="open materials →">buka materi →</span>
+    </div>
+<div class="term" aria-hidden="true"><span class="p">&gt;&gt;&gt;</span> km = <span class="kw">KMeans</span>(3, n_init=10).fit(Z)
+<span class="p">&gt;&gt;&gt;</span> df[<span class="ok">"segmen"</span>] = km.labels_
+<span class="p">&gt;&gt;&gt;</span> df.<span class="kw">groupby</span>(<span class="ok">"segmen"</span>)[<span class="ok">"churn"</span>].mean()
+segmen
+reguler           0.32
+sering-hemat      0.11
+jarang-premium    0.44
+<span class="n">Name: churn, dtype: float64</span></div>
+  </a>
+  <div class="more" style="grid-template-columns:1fr">
+    <div class="soon"><b>Big Data Management</b><span data-i18n data-id="segera hadir" data-en="coming soon">segera hadir</span></div>
+  </div>
+
+  <h3 class="grp" style="margin:34px 0 12px" data-i18n data-id="mata kuliah yang pernah diampu" data-en="courses taught">mata kuliah yang pernah diampu</h3>
+  <ul class="courses">
+    <li class="hl"><i>01</i><span data-i18n data-id="Sistem Basis Data" data-en="Database Systems">Sistem Basis Data</span></li>
+    <li class="hl"><i>02</i><span data-i18n data-id="Data Warehouse dan Business Intelligence" data-en="Data Warehouse and Business Intelligence">Data Warehouse dan Business Intelligence</span></li>
+    <li class="hl"><i>03</i><span data-i18n data-id="Penambangan Data" data-en="Data Mining">Penambangan Data</span></li>
+    <li><i>04</i><span data-i18n data-id="Pengelolaan Big Data" data-en="Big Data Management">Pengelolaan Big Data</span></li>
+    <li><i>05</i><span data-i18n data-id="Algoritma dan Pemrograman" data-en="Algorithms and Programming">Algoritma dan Pemrograman</span></li>
+    <li><i>06</i><span data-i18n data-id="Integrasi Aplikasi Enterprise" data-en="Enterprise Application Integration">Integrasi Aplikasi Enterprise</span></li>
+    <li><i>07</i><span data-i18n data-id="Struktur Data dan Algoritma" data-en="Data Structures and Algorithms">Struktur Data dan Algoritma</span></li>
+    <li><i>08</i><span data-i18n data-id="Pengembangan Aplikasi Mobile" data-en="Mobile Application Development">Pengembangan Aplikasi Mobile</span></li>
+    <li><i>09</i><span data-i18n data-id="Pelatihan dan Sertifikasi" data-en="Training and Certification">Pelatihan dan Sertifikasi</span></li>
+    <li><i>10</i><span data-i18n data-id="Matematika Diskrit" data-en="Discrete Mathematics">Matematika Diskrit</span></li>
+    <li><i>11</i>User Experience Design</li>
+    <li><i>12</i>Capstone Design and Project</li>
+  </ul>
+</section>
+
+<section class="s" id="pengalaman">
+  <h2 data-i18n data-id="03 · pengalaman &lt;span&gt;perjalanan karier&lt;/span&gt;" data-en="03 · experience &lt;span&gt;career path&lt;/span&gt;">03 · pengalaman <span>perjalanan karier</span></h2>
+  <p class="lead" data-i18n data-id="Dari pengembang web lepas hingga pengelola program studi." data-en="From freelance web developer to study programme management.">Dari pengembang web lepas hingga pengelola program studi.</p>
+  <ul class="tl">
+    <li class="now"><div class="h"><b data-i18n data-id="Sekretaris Program Studi Sistem Informasi" data-en="Secretary of the Information Systems Study Program">Sekretaris Program Studi Sistem Informasi</b><span class="org">Telkom University</span></div>
+      <div class="when"><span data-i18n data-id="Okt 2024 – sekarang" data-en="Oct 2024 – present">Okt 2024 – sekarang</span><span class="live">● aktif</span></div>
+      <p data-i18n data-id="Mendukung fungsi akademik dan administrasi prodi: mengoordinasikan jadwal akademik, mengelola data mahasiswa, membantu kebutuhan dosen, dan menjaga komunikasi antara mahasiswa, dosen, dan administrasi." data-en="Supporting the department's academic and administrative functions: coordinating academic schedules, managing student records, assisting faculty with programme needs, and ensuring smooth communication between students, lecturers, and the administration.">Mendukung fungsi akademik dan administrasi prodi: mengoordinasikan jadwal akademik, mengelola data mahasiswa, membantu kebutuhan dosen, dan menjaga komunikasi antara mahasiswa, dosen, dan administrasi.</p></li>
+    <li class="now"><div class="h"><b data-i18n data-id="Dosen" data-en="Lecturer">Dosen</b><span class="org">Telkom University</span></div>
+      <div class="when"><span data-i18n data-id="Jan 2020 – sekarang" data-en="Jan 2020 – present">Jan 2020 – sekarang</span><span class="live">● aktif</span></div>
+      <p data-i18n data-id="Mengampu mata kuliah data dan perangkat lunak di S1 Sistem Informasi, membimbing tugas akhir di bidang data science, machine learning, dan data engineering." data-en="Teaching data and software courses in S1 Information Systems, and supervising final projects in data science, machine learning, and data engineering.">Mengampu mata kuliah data dan perangkat lunak di S1 Sistem Informasi, membimbing tugas akhir di bidang data science, machine learning, dan data engineering.</p></li>
+    <li><div class="h"><b data-i18n data-id="Kepala Laboratorium Enterprise Data Management" data-en="Head of Enterprise Data Management Laboratory">Kepala Laboratorium Enterprise Data Management</b><span class="org">Telkom University</span></div>
+      <div class="when"><span data-i18n data-id="Agu 2021 – Okt 2025" data-en="Aug 2021 – Oct 2025">Agu 2021 – Okt 2025</span></div>
+      <p data-i18n data-id="Mengawasi dan membangun kolaborasi riset data antara dosen, kegiatan mahasiswa, dan tugas akhir di bidang Data Engineering, Data Science, dan Data Analytics." data-en="Overseeing and fostering collaboration in data research among faculty, student activities, and final projects in Data Engineering, Data Science, and Data Analytics.">Mengawasi dan membangun kolaborasi riset data antara dosen, kegiatan mahasiswa, dan tugas akhir di bidang Data Engineering, Data Science, dan Data Analytics.</p></li>
+    <li><div class="h"><b>Blogger &amp; Instructor</b><span class="org">ngodingdata.com</span></div>
+      <div class="when"><span data-i18n data-id="Sep 2019 – Jan 2025 · mandiri, jarak jauh" data-en="Sep 2019 – Jan 2025 · self-employed, remote">Sep 2019 – Jan 2025 · mandiri, jarak jauh</span></div>
+      <p data-i18n data-id="Menulis artikel tentang data, pemrograman, basis data, cloud, dan machine learning, serta membuka kelas privat di bootcamp.ngodingdata.com: Python, Web Scraping, dan Machine Learning." data-en="Writing articles on data, programming, databases, cloud, and machine learning, and running private training at bootcamp.ngodingdata.com: Python, Web Scraping, and Machine Learning.">Menulis artikel tentang data, pemrograman, basis data, cloud, dan machine learning, serta membuka kelas privat di bootcamp.ngodingdata.com: Python, Web Scraping, dan Machine Learning.</p></li>
+    <li><div class="h"><b data-i18n data-id="Instruktur" data-en="Instructor">Instruktur</b><span class="org">Digital Talent Scholarship · Kominfo</span></div>
+      <div class="when"><span data-i18n data-id="Des 2018 – Agu 2024 · musiman" data-en="Dec 2018 – Aug 2024 · seasonal">Des 2018 – Agu 2024 · musiman</span></div>
+      <p data-i18n data-id="Instruktur Fresh Graduate Academy (FGA DTS) selama 7 angkatan di ITB dan Telkom University: Python Programming, Data Analytics, Machine Learning, Java Programming, dan Internet of Things." data-en="Instructor at the Fresh Graduate Academy (FGA DTS) for 7 seasons at ITB and Telkom University: Python Programming, Data Analytics, Machine Learning, Java Programming, and Internet of Things.">Instruktur Fresh Graduate Academy (FGA DTS) selama 7 angkatan di ITB dan Telkom University: Python Programming, Data Analytics, Machine Learning, Java Programming, dan Internet of Things.</p></li>
+    <li><div class="h"><b>Business Intelligence Engineer</b><span class="org">Smart City &amp; Community Innovation Center ITB</span></div>
+      <div class="when"><span data-i18n data-id="Jul 2018 – Des 2019" data-en="Jul 2018 – Dec 2019">Jul 2018 – Des 2019</span></div>
+      <p data-i18n data-id="Mengolah data dari berbagai sumber menjadi dasbor visualisasi untuk kepentingan publik, dengan teknologi Big Data." data-en="Processing data from various sources into visualisation dashboards for the public interest, using Big Data technologies.">Mengolah data dari berbagai sumber menjadi dasbor visualisasi untuk kepentingan publik, dengan teknologi Big Data.</p></li>
+    <li><div class="h"><b data-i18n data-id="Asisten Dosen" data-en="Assistant Lecturer">Asisten Dosen</b><span class="org">Institut Teknologi Bandung</span></div>
+      <div class="when"><span data-i18n data-id="Jan 2019 – Nov 2019 · paruh waktu" data-en="Jan 2019 – Nov 2019 · part-time">Jan 2019 – Nov 2019 · paruh waktu</span></div>
+      <p data-i18n data-id="Membantu pengajaran pemrograman dasar Python untuk mahasiswa ITB, dan asisten topik machine learning dengan fokus natural language processing (NLP)." data-en="Helping teach basic Python programming to ITB students, and assisting in machine learning with a focus on natural language processing (NLP).">Membantu pengajaran pemrograman dasar Python untuk mahasiswa ITB, dan asisten topik machine learning dengan fokus natural language processing (NLP).</p></li>
+    <li><div class="h"><b data-i18n data-id="Guru TI" data-en="IT Teacher">Guru TI</b><span class="org">Pondok Pesantren Al-Ishlah, Lamongan</span></div>
+      <div class="when">Jun 2012 – Jun 2016</div>
+      <p data-i18n data-id="Mengajar komputer, bahasa Inggris, bahasa Arab, dan matematika." data-en="Teaching computing, English, Arabic, and mathematics.">Mengajar komputer, bahasa Inggris, bahasa Arab, dan matematika.</p></li>
+    <li><div class="h"><b>Web Developer</b><span class="org">Indonesian Developer · Surabaya</span></div>
+      <div class="when"><span data-i18n data-id="Feb 2011 – Mei 2012" data-en="Feb 2011 – May 2012">Feb 2011 – Mei 2012</span></div>
+      <p data-i18n data-id="Mengerjakan proyek web dari freelancer.com: sistem informasi, e-commerce, toko daring, web personal dan institusi, serta kustomisasi template." data-en="Building web projects from freelancer.com: information systems, e-commerce, online shops, personal and institutional websites, and template customisation.">Mengerjakan proyek web dari freelancer.com: sistem informasi, e-commerce, toko daring, web personal dan institusi, serta kustomisasi template.</p></li>
+  </ul>
+</section>
+
+<section class="s" id="pendidikan">
+  <h2 data-i18n data-id="04 · pendidikan" data-en="04 · education">04 · pendidikan</h2>
+  <div class="two" style="margin-top:14px">
+    <div class="box edu"><b>Institut Teknologi Bandung</b><span class="d" data-i18n data-id="Magister Informatika (S2)" data-en="Master's degree, Informatics">Magister Informatika (S2)</span> <span class="when">· 2016 – 2018</span>
+      <p data-i18n data-id="Beasiswa penuh dari Kementerian Keuangan (LPDP)." data-en="Full scholarship from the Ministry of Finance (LPDP).">Beasiswa penuh dari Kementerian Keuangan (LPDP).</p></div>
+    <div class="box edu"><b>Institut Teknologi Sepuluh Nopember</b><span class="d" data-i18n data-id="Sarjana Teknik Informatika (S1)" data-en="Bachelor, Informatics Engineering">Sarjana Teknik Informatika (S1)</span> <span class="when">· 2007 – 2012</span>
+      <p data-i18n data-id="Beasiswa penuh dari Kementerian Agama (Program Beasiswa Santri Berprestasi, PBSB)." data-en="Full scholarship from the Ministry of Religious Affairs (Program Beasiswa Santri Berprestasi, PBSB).">Beasiswa penuh dari Kementerian Agama (Program Beasiswa Santri Berprestasi, PBSB).</p></div>
+  </div>
+</section>
+
+<section class="s" id="sertifikasi">
+  <h2 data-i18n data-id="05 · sertifikasi &lt;span&gt;9 lisensi&lt;/span&gt;" data-en="05 · certifications &lt;span&gt;9 licences&lt;/span&gt;">05 · sertifikasi <span>9 lisensi</span></h2>
+  <div class="certs" style="margin-top:14px">
+    <div class="cert"><div class="ic" style="background:#7fb3ff">IN</div><div><b>Certified Analytics Professional</b><span>INFORMS · 2025–2030</span></div></div>
+    <div class="cert"><div class="ic" style="background:#9fc4e8">IA</div><div><b>Certified Data Scientist</b><span>IABAC · 2024–2030</span></div></div>
+    <div class="cert"><div class="ic" style="background:#4fc3d9">CP</div><div><b>Business Intelligence Foundation Professional (BIFPC)</b><span>Certiprof · 2023</span></div></div>
+    <div class="cert"><div class="ic" style="background:#ffb454">MS</div><div><b>Microsoft Certified: Azure AI Fundamentals</b><span>Microsoft · 2023</span></div></div>
+    <div class="cert"><div class="ic" style="background:#ffb454">MS</div><div><b>Microsoft Certified: Azure Data Fundamentals</b><span>Microsoft · 2022</span></div></div>
+    <div class="cert"><div class="ic" style="background:#ffb454">MS</div><div><b>Microsoft Certified: Azure Fundamentals</b><span>Microsoft · 2022</span></div></div>
+    <div class="cert"><div class="ic" style="background:#5fd38d">G</div><div><b>Google Cloud Certified Cloud Digital Leader</b><span>Google · 2022</span></div></div>
+    <div class="cert"><div class="ic" style="background:#ff8a4c">AC</div><div><b>Alibaba Cloud Certified Associate: Cloud Computing</b><span class="exp">Alibaba Cloud · 2022–2024</span></div></div>
+    <div class="cert"><div class="ic" style="background:#c3a6ff">D</div><div><b data-i18n data-id="Architecting on AWS (Membangun Arsitektur Cloud di AWS)" data-en="Architecting on AWS">Architecting on AWS (Membangun Arsitektur Cloud di AWS)</b><span class="exp">Dicoding Indonesia · 2021–2024</span></div></div>
+  </div>
+</section>
+
+<section class="s" id="riset">
+  <h2 data-i18n data-id="06 · riset dan kegiatan" data-en="06 · research and activities">06 · riset dan kegiatan</h2>
+  <p class="lead" data-i18n data-id="Publikasi dan pembimbingan di bidang data." data-en="Publications and supervision in data.">Publikasi dan pembimbingan di bidang data.</p>
+  <p style="color:var(--soft);max-width:780px;margin:0" data-i18n data-id="Kelompok Keahlian &lt;b style=&quot;color:var(--ink)&quot;&gt;Digital Enterprise and Technology&lt;/b&gt;. Topik penelitian dan bimbingan tugas akhir meliputi analisis sentimen, klasifikasi dengan machine learning, deteksi objek, prediksi deret waktu, credit scoring, dan tata kelola TI." data-en="Expertise group: &lt;b style=&quot;color:var(--ink)&quot;&gt;Digital Enterprise and Technology&lt;/b&gt;. Research and final-project topics include sentiment analysis, machine-learning classification, object detection, time-series prediction, credit scoring, and IT governance.">Kelompok Keahlian <b style="color:var(--ink)">Digital Enterprise and Technology</b>. Topik penelitian dan bimbingan tugas akhir meliputi analisis sentimen, klasifikasi dengan machine learning, deteksi objek, prediksi deret waktu, credit scoring, dan tata kelola TI.</p>
+  <div class="ids">
+    <a href="https://scholar.google.com/citations?user=q1AQOGMAAAAJ" rel="noopener"><b>Google Scholar</b><span>q1AQOGMAAAAJ</span></a>
+    <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6736991" rel="noopener"><b>SINTA</b><span>ID 6736991</span></a>
+    <a href="https://www.scopus.com/authid/detail.uri?authorId=57208572883" rel="noopener"><b>Scopus</b><span>Author ID 57208572883</span></a>
+  </div>
+  <!-- <div class="two" style="margin-top:14px">
+    <div class="box"><h3 data-i18n data-id="organisasi" data-en="organisations">organisasi</h3>
+      <p style="margin:0 0 8px;color:var(--soft)" data-i18n data-id="&lt;b style=&quot;color:var(--ink)&quot;&gt;Telkom University (FRI)&lt;/b&gt;: Kepala Enterprise Data Engineering Laboratory, 2021 – sekarang" data-en="&lt;b style=&quot;color:var(--ink)&quot;&gt;Telkom University (FRI)&lt;/b&gt;: Head of Enterprise Data Engineering Laboratory, 2021 – present"><b style="color:var(--ink)">Telkom University (FRI)</b>: Kepala Enterprise Data Engineering Laboratory, 2021 – sekarang</p>
+      <p style="margin:0;color:var(--soft)" data-i18n data-id="&lt;b style=&quot;color:var(--ink)&quot;&gt;Ikatan Keluarga Pondok Pesantren Al-Ishlah (IKPI)&lt;/b&gt;: Kepala Bidang Teknologi Informasi, 2014 – 2016" data-en="&lt;b style=&quot;color:var(--ink)&quot;&gt;Ikatan Keluarga Pondok Pesantren Al-Ishlah (IKPI)&lt;/b&gt;: Head of Information Technology, 2014 – 2016"><b style="color:var(--ink)">Ikatan Keluarga Pondok Pesantren Al-Ishlah (IKPI)</b>: Kepala Bidang Teknologi Informasi, 2014 – 2016</p></div>
+    <div class="box"><h3 data-i18n data-id="kegiatan sukarela" data-en="volunteering">kegiatan sukarela</h3>
+      <p style="margin:0;color:var(--soft)" data-i18n data-id="&lt;b style=&quot;color:var(--ink)&quot;&gt;Pengajar Credit Earnings, Satria Data 2024&lt;/b&gt; (Statistika Ria dan Festival Sains Data): mengajar web scraping data media sosial." data-en="&lt;b style=&quot;color:var(--ink)&quot;&gt;Credit Earnings instructor, Satria Data 2024&lt;/b&gt; (Statistika Ria and Data Science Festival): teaching social-media web scraping."><b style="color:var(--ink)">Pengajar Credit Earnings, Satria Data 2024</b> (Statistika Ria dan Festival Sains Data): mengajar web scraping data media sosial.</p></div>
+  </div> -->
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Faqih Hamami · <span data-i18n data-id="Program Studi S1 Sistem Informasi, Telkom University" data-en="S1 Information Systems, Telkom University">Program Studi S1 Sistem Informasi, Telkom University</span></span>
+  <span><a href="https://www.linkedin.com/in/faqihhamami/">LinkedIn</a> · <a href="https://github.com/faqihhamami">GitHub</a> · <a href="https://www.youtube.com/@faqihhamami/">YouTube</a> · <a href="https://ngodingdata.com">ngodingdata.com</a></span>
+</div></footer>
+
+<script>
+(function () {
+  var L; try { L = localStorage.getItem("dbp-lang") === "en" ? "en" : "id"; } catch (e) { L = "id"; }
+  var T = { id: "Faqih Hamami · Dosen Sistem Informasi, Telkom University", en: "Faqih Hamami · Lecturer in Information Systems, Telkom University" };
+  var LIVE = { id: "● aktif", en: "● current" };
+  function apply() {
+    document.documentElement.lang = L;
+    document.title = T[L];
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+      var v = el.getAttribute("data-" + L); if (v != null) el.innerHTML = v;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".live"), function (el) { el.textContent = LIVE[L]; });
+    var img = document.querySelector(".photo img"); if (img) img.alt = L === "en" ? "Photo of Faqih Hamami" : "Foto Faqih Hamami";
+    var t = document.getElementById("ltog");
+    t.innerHTML = ["id", "en"].map(function (k) { return '<button type="button" data-l="' + k + '" aria-pressed="' + (k === L) + '">' + k.toUpperCase() + "</button>"; }).join("");
+    Array.prototype.forEach.call(t.querySelectorAll("button"), function (b) {
+      b.onclick = function () { L = b.dataset.l; try { localStorage.setItem("dbp-lang", L); } catch (e) {} apply(); };
+    });
+  }
+  apply();
+})();
+</script>
+</body>
+</html>
